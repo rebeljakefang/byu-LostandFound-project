@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lost and Found | Report Item</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="logo">BYU</span><span>Lost and Found</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a class="active" href="report.html">Report Item</a>
+      <a href="search.html">Search Items</a>
+      <a href="mission.html">Our Mission</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-report">
+      <div class="hero-overlay">
+        <h1>Reporting and Contact Page</h1>
+        <div class="underline"></div>
+      </div>
+    </section>
+
+    <section class="form-section narrow">
+      <h2>Report Lost Item</h2>
+      <p class="helper-text">Fill out the form below. All fields match the spreadsheet columns your team is using.</p>
+
+      <form id="lostItemForm" class="lost-form">
+        <div class="form-row">
+          <label for="firstName">First Name</label>
+          <input id="firstName" name="firstName" type="text" required />
+        </div>
+
+        <div class="form-row">
+          <label for="lastName">Last Name</label>
+          <input id="lastName" name="lastName" type="text" required />
+        </div>
+
+        <div class="form-row">
+          <label for="item">Item</label>
+          <input id="item" name="item" type="text" required />
+        </div>
+
+        <div class="form-row">
+          <label for="description">Item Description</label>
+          <textarea id="description" name="description" rows="5" required></textarea>
+        </div>
+
+        <div class="form-row">
+          <label for="contact">Contact Information</label>
+          <input id="contact" name="contact" type="text" required />
+        </div>
+
+        <div class="form-row two-columns">
+          <div>
+            <label for="dateLost">Date Lost</label>
+            <input id="dateLost" name="dateLost" type="date" required />
+          </div>
+          <div>
+            <label for="locationLost">Location Lost</label>
+            <input id="locationLost" name="locationLost" type="text" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label for="photo">Upload a Photo of the Lost Item</label>
+          <input id="photo" name="photo" type="file" accept="image/*" />
+          <img id="photoPreview" class="photo-preview" alt="Photo preview" hidden />
+        </div>
+
+        <button class="primary-btn" type="submit">Submit Item</button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Lost and Found Team Project</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/report.js"></script>
+</body>
+</html>

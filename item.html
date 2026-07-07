@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lost and Found | Item Details</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="logo">BYU</span><span>Lost and Found</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="report.html">Report Item</a>
+      <a class="active" href="search.html">Search Items</a>
+      <a href="mission.html">Our Mission</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-search hero-small">
+      <div class="hero-overlay">
+        <h1>Item Details</h1>
+        <div class="underline"></div>
+      </div>
+    </section>
+
+    <section class="item-detail-page narrow">
+      <div class="breadcrumb">
+        <a href="search.html">Search Items</a> / <span>Item Details</span>
+      </div>
+
+      <p id="itemMessage" class="helper-text">Loading item details...</p>
+
+      <div id="itemDetail" class="item-detail-layout" hidden>
+        <div>
+          <h2 id="detailTitle">Item Details</h2>
+          <table class="detail-table">
+            <tbody id="detailTableBody"></tbody>
+          </table>
+
+          <div class="detail-actions detail-actions-row">
+            <button id="markReturnedButton" class="primary-button" type="button">Returned to Owner</button>
+            <a class="secondary-button" href="search.html">Back to Search</a>
+          </div>
+        </div>
+
+        <div id="detailPhotoWrap" class="detail-photo-wrap"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Lost and Found Team Project</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/item.js"></script>
+</body>
+</html>

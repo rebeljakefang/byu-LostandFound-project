@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lost and Found | Search Items</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="logo">BYU</span><span>Lost and Found</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="report.html">Report Item</a>
+      <a class="active" href="search.html">Search Items</a>
+      <a href="mission.html">Our Mission</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-search">
+      <div class="hero-overlay">
+        <h1>Search For Items</h1>
+        <div class="underline"></div>
+      </div>
+    </section>
+
+    <section class="search-section narrow">
+      <h2>Current Reported Items</h2>
+      <p class="helper-text">Search by item, description, location, first name, last name, or contact information.</p>
+      <input id="searchInput" class="search-input" type="search" placeholder="Search for an item..." />
+      <p id="itemsMessage" class="helper-text">Loading items...</p>
+      <div id="itemsGrid" class="items-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Lost and Found Team Project</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+  <script src="scripts/search.js"></script>
+</body>
+</html>
