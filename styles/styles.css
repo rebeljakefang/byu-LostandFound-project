@@ -84,19 +84,20 @@ body {
 }
 
 .hero-home {
-  background-image: linear-gradient(rgba(0,0,0,.50), rgba(0,0,0,.50)), radial-gradient(circle at center, #6b6b6b, #222222);
+  background-image: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url('../images/home-hero.png');
 }
 
 .hero-report {
-  background-image: linear-gradient(rgba(0,0,0,.52), rgba(0,0,0,.52)), radial-gradient(circle at center, #557a95, #1d2935);
+  background-image: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url('../images/report-hero.png');
 }
 
 .hero-search {
-  background-image: linear-gradient(rgba(0,0,0,.52), rgba(0,0,0,.52)), radial-gradient(circle at center, #816c54, #1f1f1f);
+  background-image: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url('../images/search-hero.png');
 }
 
 .hero-mission {
-  background-image: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), radial-gradient(circle at center, #7fa8c9, #e1bd65);
+  background-image: linear-gradient(rgba(255,255,255,.15), rgba(255,255,255,.15)), url('../images/mission-hero.png');
+  color: #1d1d1d;
 }
 
 .hero h1 {
@@ -526,5 +527,229 @@ footer {
 @media (max-width: 760px) {
   .item-detail-layout {
     grid-template-columns: 1fr;
+  }
+}
+
+
+.feature-img {
+  width: 100%;
+  display: block;
+  border: 1px solid #dddddd;
+  object-fit: cover;
+}
+
+.team-desk-img {
+  aspect-ratio: 16 / 9;
+}
+
+.mission-team-img {
+  aspect-ratio: 4 / 3;
+}
+
+.narrow {
+  width: min(1350px, calc(100% - 3rem));
+}
+
+.intro,
+.form-section,
+.search-section,
+.split-section,
+.item-detail-page {
+  padding: 2.5rem;
+}
+
+.hero {
+  min-height: 340px;
+}
+
+.hero-small {
+  min-height: 260px;
+}
+
+.items-grid {
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1.8rem;
+}
+
+.item-card img {
+  height: 280px;
+}
+
+.split-section {
+  grid-template-columns: 1fr 1.35fr;
+}
+
+.team-desk-img {
+  min-height: 320px;
+}
+
+.item-detail-layout,
+.detail-layout {
+  grid-template-columns: 1fr 1.4fr;
+}
+
+.detail-photo {
+  max-height: 600px;
+}
+
+@media (max-width: 900px) {
+  .narrow {
+    width: min(1000px, calc(100% - 2rem));
+  }
+
+  .hero {
+    min-height: 260px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.2rem, 9vw, 4rem);
+  }
+
+  .split-section,
+  .item-detail-layout,
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .team-desk-img {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .site-header {
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    font-size: 1rem;
+  }
+
+  .hero {
+    min-height: 210px;
+  }
+
+  .underline {
+    height: 6px;
+  }
+
+  .intro,
+  .form-section,
+  .search-section,
+  .split-section,
+  .item-detail-page {
+    padding: 1.15rem;
+  }
+
+  .items-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .item-card img {
+    height: 230px;
+  }
+
+  .primary-btn,
+  .primary-button,
+  .secondary-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+body {
+  font-size: 18px;
+}
+
+.narrow {
+  width: 80vw !important;
+  max-width: 1500px !important;
+}
+
+.hero {
+  min-height: 380px !important;
+}
+
+.hero h1 {
+  font-size: clamp(3.5rem, 6vw, 6rem) !important;
+}
+
+.intro,
+.form-section,
+.search-section,
+.split-section,
+.item-detail-page {
+  padding: 3rem !important;
+  margin-top: 2rem !important;
+}
+
+.quick-actions {
+  gap: 2rem !important;
+}
+
+.action-card {
+  padding: 2.5rem !important;
+  min-height: 160px;
+}
+
+.action-card h2 {
+  font-size: 2.3rem;
+}
+
+.split-section {
+  grid-template-columns: 1fr 1.2fr !important;
+}
+
+.feature-img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.split-section h2 {
+  font-size: 3rem;
+}
+
+.items-grid {
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)) !important;
+}
+
+.item-card img {
+  height: 320px !important;
+}
+
+@media (max-width: 800px) {
+  body {
+    font-size: 16px;
+  }
+
+  .narrow {
+    width: 92vw !important;
+  }
+
+  .hero {
+    min-height: 240px !important;
+  }
+
+  .hero h1 {
+    font-size: 2.6rem !important;
+  }
+
+  .quick-actions,
+  .split-section {
+    grid-template-columns: 1fr !important;
+  }
+
+  .feature-img {
+    height: auto;
+  }
+
+  .intro,
+  .form-section,
+  .search-section,
+  .split-section,
+  .item-detail-page,
+  .action-card {
+    padding: 1.25rem !important;
   }
 }

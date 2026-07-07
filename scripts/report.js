@@ -1,4 +1,4 @@
-// Replace this after you publish the Apps Script web app.
+
 const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxZhiRuiiZNVh4rbbYz5fjzeAULcmUM2sUv0y2isvklssAtH3rNKil8Q28FYTdTIUVe/exec';
 
 const form = document.querySelector('#lostItemForm');
